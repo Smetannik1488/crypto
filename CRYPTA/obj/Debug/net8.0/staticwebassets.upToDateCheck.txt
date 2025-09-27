@@ -1,0 +1,5 @@
+wwwroot\app.css
+wwwroot\icons\close.png
+wwwroot\icons\close1.png
+wwwroot\icons\delete.png
+wwwroot\icons\iconplus.png
